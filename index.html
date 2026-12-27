@@ -21,15 +21,27 @@ h2{font-family:DIN,sans-serif;font-weight:700;font-size:16px;letter-spacing:2.2p
 strong{font-weight:700} a{color:#292620}
 ul{padding-left:22px} li{margin-bottom:8px}
 footer{margin-top:44px;font-family:DIN,sans-serif;font-weight:700;font-size:13px;letter-spacing:1px;color:#5E574B;text-align:center}
+
+/* Common Ground behind the page: the painting stays still; the paper slides over it (Colin, 27 Dec). */
+html{background:#1d2a17}
+body{background:transparent}
+.park{position:fixed;left:0;right:0;top:0;height:100vh;height:100lvh;z-index:-1;background:url(/common-ground.jpg) center/cover no-repeat}
+main{background:#F4EFDF;margin:22px auto;max-width:680px;box-shadow:0 2px 14px rgba(0,0,0,.35);border-radius:2px;padding:26px 20px 44px}
+@media (max-width:500px){main{margin:18px 18px} body{font-size:17.5px}}
+@media (min-width:760px){main{margin:48px auto}}
+main p, main li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+main a, main strong{hyphens:manual;-webkit-hyphens:manual}
+main h1 + p{text-align:left}
 </style>
 </head>
 <body>
+<div class="park" aria-hidden="true"></div>
 <main>
 <header class="mast"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><rect x="2" y="2" width="96" height="96" rx="24" fill="#F7C770"/><g fill="#06450F"><path d="M24 11H44V45H11V24A13 13 0 0 1 24 11Z"/><path d="M56 11H76A13 13 0 0 1 89 24V45H56Z"/><path d="M11 55H44V89H24A13 13 0 0 1 11 76Z"/><path d="M56 55H89V76A13 13 0 0 1 76 89H56Z"/></g><circle cx="50" cy="50" r="15" fill="#F7C770"/><circle cx="50" cy="50" r="8" fill="#005BB2"/></svg><a href="/">Districts&ensp;United</a><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><rect x="2" y="2" width="96" height="96" rx="24" fill="#F7C770"/><g fill="#06450F"><path d="M24 11H44V45H11V24A13 13 0 0 1 24 11Z"/><path d="M56 11H76A13 13 0 0 1 89 24V45H56Z"/><path d="M11 55H44V89H24A13 13 0 0 1 11 76Z"/><path d="M56 55H89V76A13 13 0 0 1 76 89H56Z"/></g><circle cx="50" cy="50" r="15" fill="#F7C770"/><circle cx="50" cy="50" r="8" fill="#005BB2"/></svg></header>
 <h1 style="text-align:center;margin-top:40px">Everyone has a path to the center.</h1>
-<p style="text-align:center">Districts United is a civic app for Berkeley: rank what matters to your city, vote on a monthly community ballot, and speak your mind in the Rant Room.</p>
-<p style="text-align:center"><em>Coming soon. Unofficial, non-partisan, and not a scientific poll.</em></p>
-<p style="text-align:center">Questions: <a href="mailto:colin@districtsunited.net">colin@districtsunited.net</a></p>
+<p style="text-align:center;text-align-last:center">Districts United is a civic app for Berkeley: rank what matters to your city, vote on a monthly community ballot, and speak your mind in the Rant Room.</p>
+<p style="text-align:center;text-align-last:center"><em>Coming soon. Unofficial, non-partisan, and not a scientific poll.</em></p>
+<p style="text-align:center;text-align-last:center">Questions: <a href="mailto:colin@districtsunited.net">colin@districtsunited.net</a></p>
 <footer>DISTRICTS UNITED · BERKELEY · <a href="/privacy/">PRIVACY</a></footer>
 </main>
 </body>
